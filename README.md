@@ -205,7 +205,7 @@ The application (`app.py`) provides an interactive interface for evaluating orde
 
 ### Step 1: Clone Repository
 ```bash
-git clone https://github.com/<your-username>/product-return-prediction.git
+git clone https://github.com/rajat-003/Return_rate_prediction_ecom
 cd product-return-prediction
 ```
 
@@ -251,6 +251,6 @@ product-return-prediction/
 
 ---
 
-## 👤 Author
+## Author
 * **Project**: E-Commerce Product Return Prediction Engine
 * **Portfolio**: Machine Learning & Data Science Projects
